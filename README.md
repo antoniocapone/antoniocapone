@@ -5,10 +5,3 @@
 ## Contact information
 - You can contact me at: antonino2002d@gmail.com
 - Visit my [LinkedIn profile](https://linkedin.com/in/antonio-capone-7842571b9)
-
-## Known Tools
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,python,zig,git,github,linux,vscode,raspberrypi,matlab,latex,flask,cmake,bash,arduino" />
-  </a>
-</p>
